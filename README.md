@@ -30,3 +30,7 @@ Extension Chrome (Manifest V3) : `chrome://extensions`, mode développeur, « Ch
 Les seconds demandent Playwright pour Python et Pillow.
 
 Police Roboto (Google, licence Apache 2.0).
+
+## En ligne
+
+https://bloqueur-format-vertical.pages.dev (mot de passe visiteur : `bloqueurformatvertical_visiteur`).
