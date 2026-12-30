@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Bloqueur</title>
+  <link rel="stylesheet" href="fenetre.css">
+</head>
+<body>
+  <section id="bandeau" class="groupe" aria-label="Avant le verrou" hidden>
+    <strong id="delai"></strong>
+    <div>
+      <button id="bascule" type="button"></button>
+      <button id="retirer-avant" type="button" class="neutre">Désinstaller</button>
+    </div>
+    <small id="aide-avant" hidden></small>
+  </section>
+
+  <section id="alerte" class="groupe" role="alert" hidden>
+    <strong>Protection incomplète</strong>
+    <p id="manque-sites" hidden>Accès aux sites limité : page « Extensions », « Détails », « Sur tous les sites ».</p>
+    <p id="manque-prive" hidden>Navigation privée non couverte : page « Extensions », « Détails », puis autoriser en navigation privée.</p>
+  </section>
+
+  <header>
+    <img src="icones/128.png" alt="" width="26" height="26">
+    <h1>Bloqueur</h1>
+    <span id="etat"></span>
+  </header>
+
+  <main>
+    <span id="jours"></span>
+    <strong id="unite">jours restants</strong>
+    <small id="fin">jusqu'au 1er juin 2027</small>
+    <div id="progres" role="progressbar" aria-label="Progression jusqu'au 1er juin 2027" aria-valuemin="0" aria-valuemax="100"><i></i></div>
+    <small id="pourcent"></small>
+  </main>
+
+  <section id="retrait" class="groupe" hidden>
+    <p>Le bloqueur est terminé, tu peux le retirer.</p>
+    <button id="retirer" type="button">Désinstaller</button>
+    <small id="aide">Ou : page « Extensions », « Supprimer ».</small>
+  </section>
+
+  <section class="groupe graphique" aria-label="Blocages">
+    <div class="compte">
+      <span id="total">0</span><strong id="mot">blocages</strong>
+      <small>dont <span id="aujourdhui">0</span> aujourd'hui</small>
+    </div>
+    <div id="courbe"></div>
+  </section>
+
+  <fieldset aria-label="Thème">
+    <label><input type="radio" name="theme" value="auto" checked><span>Auto</span></label>
+    <label><input type="radio" name="theme" value="clair"><span>Clair</span></label>
+    <label><input type="radio" name="theme" value="sombre"><span>Sombre</span></label>
+  </fieldset>
+
+  <script src="regles.js"></script>
+  <script src="fenetre.js"></script>
+</body>
+</html>

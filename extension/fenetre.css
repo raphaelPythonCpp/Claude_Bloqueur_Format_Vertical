@@ -1,0 +1,118 @@
+/* Petite fenêtre, style « One UI » (planche C2). Police Roboto (Google, licence Apache 2.0). */
+@font-face { font-family: bfvRoboto; font-weight: 300; src: url(fonts/roboto-300.woff2) format('woff2'); }
+@font-face { font-family: bfvRoboto; font-weight: 400; src: url(fonts/roboto-400.woff2) format('woff2'); }
+@font-face { font-family: bfvRoboto; font-weight: 500; src: url(fonts/roboto-500.woff2) format('woff2'); }
+@font-face { font-family: bfvRoboto; font-weight: 700; src: url(fonts/roboto-700.woff2) format('woff2'); }
+
+/* Thèmes : Auto suit le système, Clair et Sombre le forcent. */
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#f2f2f4, #000);
+  --fg: light-dark(#111216, #f7f7f7);
+  --mut: light-dark(#63666e, #9d9fa6);
+  --card: light-dark(#fff, #19191b);
+  --line: light-dark(#e6e6ea, #2a2a2d);
+  --ac: light-dark(#1a6fe8, #3e8ef7);
+  --track: light-dark(#e9e9ed, #262628);
+  --sel: light-dark(#fff, #47474b);
+  --da: light-dark(#1f4fd8, #7d99e8);
+  --dm: light-dark(#5d6575, #9aa1b2);
+  --dl: light-dark(#dcd9d0, #2a2f3b);
+  --warn: light-dark(#b3261e, #ff8a80);
+  --warnbg: light-dark(#fdecea, #35191a);
+}
+:root[data-theme="clair"] { color-scheme: light; }
+:root[data-theme="sombre"] { color-scheme: dark; }
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  width: 340px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--bg);
+  color: var(--fg);
+  font: 13px/1.3 bfvRoboto, Roboto, "Segoe UI", system-ui, sans-serif;
+}
+
+header { display: flex; align-items: center; gap: 9px; }
+header img { display: block; }
+h1 { font-size: 18px; font-weight: 500; }
+#etat { margin-left: auto; color: var(--ac); font-weight: 700; }
+
+main { text-align: center; }
+main > span, main > strong, main > small { display: block; }
+#jours { font-size: 60px; font-weight: 300; line-height: 1.05; letter-spacing: -2px; }
+#unite { font-size: 16px; font-weight: 500; }
+#fin { margin-top: 2px; font-size: 14px; color: var(--mut); }
+#progres { height: 8px; margin: 10px 8px 4px; border-radius: 4px; background: var(--track); overflow: hidden; }
+#progres i { display: block; height: 100%; border-radius: 4px; background: var(--ac); }
+#pourcent { font-size: 12px; color: var(--mut); }
+.fini #progres, .fini #pourcent { display: none; }
+
+.groupe { background: var(--card); border-radius: 26px; }
+
+/* Carte du graphique F1 (couleurs et traits de Digital Education). */
+.graphique { padding: 10px 12px 6px; }
+.compte { display: flex; align-items: baseline; gap: 7px; padding: 0 6px 6px; }
+#total { font-size: 32px; font-weight: 500; line-height: 1.1; }
+.compte strong { font-weight: 400; font-size: 15px; }
+.compte small { margin-left: auto; color: var(--mut); font-size: 12.5px; }
+#courbe svg {
+  display: block; width: 100%; height: auto; overflow: visible;
+  filter: drop-shadow(0 6px 10px color-mix(in srgb, var(--da) 28%, transparent));
+}
+#courbe text { fill: var(--dm); font-size: 11px; }
+.grille { stroke: var(--dl); stroke-width: 1; }
+.grille.verticale { stroke-dasharray: 2 4; }
+.axe { stroke: var(--dm); stroke-width: 1.2; }
+.courbe { fill: none; stroke: var(--da); stroke-width: 3; stroke-linejoin: round; stroke-linecap: round; }
+.point, .marque { fill: var(--da); }
+.zone { fill: transparent; outline: none; cursor: pointer; }
+.zone:focus-visible { stroke: var(--ac); stroke-width: 1; }
+.bulle { pointer-events: none; }
+.bulle rect { fill: var(--fg); }
+#courbe .bulle text { fill: var(--bg); font-weight: 500; }
+
+/* Bandeau d'avant le 1er janvier (planche G3). */
+#bandeau { padding: 9px 12px 10px; text-align: center; }
+#delai { display: block; font-size: 15px; font-weight: 500; }
+#bandeau div { display: flex; gap: 8px; margin-top: 7px; }
+#bandeau button { flex: 1; padding: 7px 0; }
+
+/* Alerte « mal activé » ; sans accès aux sites, seul le total des blocages reste affiché. */
+#alerte { padding: 10px 18px; border: 1px solid var(--warn); background: var(--warnbg); }
+#alerte strong { color: var(--warn); font-size: 15px; }
+#alerte p { margin-top: 3px; font-size: 12px; }
+.sans-sites #courbe { display: none; }
+
+#retrait { padding: 12px 18px; text-align: center; }
+#retrait p { font-size: 14px; }
+button {
+  padding: 8px 22px; border: 0; border-radius: 20px; background: var(--ac); color: #fff;
+  font: 500 14px bfvRoboto, Roboto, "Segoe UI", system-ui, sans-serif; cursor: pointer;
+}
+#bascule.arret, button.neutre { background: var(--track); color: var(--fg); }
+#retrait button { margin: 8px 0 6px; }
+#retrait small, #bandeau small { display: block; color: var(--mut); font-size: 11.5px; }
+#bandeau small { margin-top: 6px; }
+
+/* Bandeau et alerte ensemble : resserré. */
+.serre { gap: 8px; padding-block: 10px; }
+.serre #jours { font-size: 48px; }
+
+fieldset {
+  display: flex;
+  border: 7px solid var(--card);
+  border-radius: 26px;
+  background: var(--track);
+  padding: 3px;
+}
+label { flex: 1; position: relative; cursor: pointer; }
+input { position: absolute; opacity: 0; pointer-events: none; }
+label span { display: block; padding: 6px 0; border-radius: 18px; text-align: center; font-size: 14px; }
+input:checked + span { background: var(--sel); font-weight: 500; box-shadow: 0 1px 3px #0003; }
+input:focus-visible + span { outline: 2px solid var(--ac); }

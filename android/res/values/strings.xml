@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bloqueur vertical</string>
+
+    <!-- Écran noir : « À quoi tu joues ?!? » puis « Tu n'as rien à chercher ici ! ». -->
+    <string name="block_question">À quoi tu joues\u00a0?!?</string>
+    <string name="block_reason">Tu n\'as rien à chercher ici\u00a0!</string>
+    <string name="block_accent">\?!?</string>
+
+    <!-- Phrase qui ne doit exister que dans les deux descriptions ci-dessous : elle désigne les pages à fermer. -->
+    <string name="guard_marker">couvre les vidéos verticales jusqu\'au 1er juin 2027</string>
+    <string name="service_summary">Écran noir sur les vidéos verticales</string>
+    <string name="service_description">Bloqueur vertical couvre les vidéos verticales jusqu\'au 1er juin 2027 (Shorts, Reels, TikTok, Spotlight) d\'un écran noir. Il lit l\'écran des applications concernées et des réglages ; rien n\'est enregistré ni envoyé.</string>
+    <string name="admin_description">Sert uniquement à empêcher la désinstallation du bloqueur du 1er janvier au 1er juin 2027. Les droits qu\'Android liste sur le verrouillage sont sans effet : l\'appli ne s\'en sert pas.</string>
+    <string name="admin_warning">Bloqueur vertical couvre les vidéos verticales jusqu\'au 1er juin 2027. Désactiver maintenant serait tricher.</string>
+
+    <plurals name="days_left">
+        <item quantity="one">jour restant</item>
+        <item quantity="other">jours restants</item>
+    </plurals>
+    <string name="progress">%1$d\u00a0%%</string>
+    <string name="start_date">1er janv.</string>
+    <string name="end_date">1er juin 2027</string>
+    <string name="locked">Verrouillé jusqu\'au 1er juin 2027</string>
+
+    <!-- Avant le 1er janvier 2027. -->
+    <string name="lock_in_days">Verrou dans %1$d\u00a0j %2$d\u00a0h</string>
+    <string name="lock_in_hours">Verrou dans %1$d\u00a0h %2$d\u00a0min</string>
+    <string name="lock_in_minutes">Verrou dans %1$d\u00a0min</string>
+    <string name="trial_on">Blocage activé, pour essayer. Verrouillé le 1er janvier à 00h00.</string>
+    <string name="trial_off">Blocage désactivé. Il se verrouille le 1er janvier à 00h00.</string>
+    <string name="deactivate">Désactiver</string>
+
+    <!-- Mise en route. -->
+    <string name="intro_title">Avant de commencer</string>
+    <string name="intro_body">Du 1er janvier 2027 à 00h00 au 1er juin 2027, un écran noir couvrira :\n\n•  YouTube Shorts (les vidéos longues restent)\n•  les Reels Instagram et Facebook\n•  TikTok en entier\n•  Snapchat Spotlight\n•  les mêmes formats dans le navigateur\n\nJusqu\'au 1er janvier, tu peux l\'essayer, le désactiver et désinstaller l\'appli. Ensuite, plus aucun moyen avant le 1er juin.\n\nQuatre autorisations vont être demandées, l\'une après l\'autre.\n\nLes appels, les SMS et les urgences ne sont jamais bloqués.</string>
+    <string name="intro_body_locked">Jusqu\'au 1er juin 2027, un écran noir couvre :\n\n•  YouTube Shorts (les vidéos longues restent)\n•  les Reels Instagram et Facebook\n•  TikTok en entier\n•  Snapchat Spotlight\n•  les mêmes formats dans le navigateur\n\nLe verrou a commencé : une fois les autorisations données, tu ne pourras plus désactiver ni désinstaller le bloqueur avant le 1er juin 2027.\n\nQuatre autorisations vont être demandées, l\'une après l\'autre.\n\nLes appels, les SMS et les urgences ne sont jamais bloqués.</string>
+    <string name="continue_button">Continuer</string>
+    <string name="step">Étape %1$d sur 4</string>
+    <string name="notifications_why">Pour te prévenir si une autorisation saute et que le blocage ne marche plus.</string>
+    <string name="battery_why">Pour que le téléphone n\'arrête pas le bloqueur en arrière-plan.</string>
+    <string name="service_why">C\'est elle qui repère les vidéos verticales. Ouvre « Applications installées » (ou la liste des services), puis « Bloqueur vertical », et active-le.\n\nSi Android affiche « Paramètre restreint » : reviens ici, appuie sur « Infos de l\'appli », puis ⋮, « Autoriser les paramètres restreints », et recommence.</string>
+    <string name="admin_why">Dernière étape : à partir du 1er janvier, elle empêche la désinstallation. Avant, le bouton « Désinstaller » de l\'appli la retire.</string>
+    <string name="admin_why_locked">Dernière étape : elle empêche la désinstallation. Ensuite, plus de retour en arrière avant le 1er juin 2027.</string>
+    <string name="time_name">Date à vérifier</string>
+    <string name="time_why">Une connexion Internet est nécessaire pour vérifier la date.</string>
+    <string name="retry">Réessayer</string>
+    <string name="app_info">Infos de l\'appli</string>
+
+    <!-- Écran principal. -->
+    <plurals name="blocks">
+        <item quantity="one">blocage</item>
+        <item quantity="other">blocages</item>
+    </plurals>
+    <string name="blocks_today">dont %1$d aujourd\'hui</string>
+    <string name="chart_title">Blocages cumulés (total : %1$d)</string>
+    <plurals name="chart_tip">
+        <item quantity="one">%1$s : %2$d blocage</item>
+        <item quantity="other">%1$s : %2$d blocages</item>
+    </plurals>
+    <string name="permissions_title">Autorisations</string>
+    <string name="service_name">Accessibilité</string>
+    <string name="admin_name">Administrateur de l\'appareil</string>
+    <string name="battery_name">Batterie sans restriction</string>
+    <string name="notifications_name">Notifications</string>
+    <string name="on">Activé ✓</string>
+    <string name="alert_missing">L\'autorisation « %1$s » n\'est pas activée.</string>
+    <string name="alert_shortcut">Un raccourci d\'accessibilité peut couper le bloqueur. Retire-le avant le 1er janvier.</string>
+    <string name="open_settings">Ouvrir les réglages</string>
+    <string name="activate_now">Activer maintenant</string>
+    <string name="activate">Activer</string>
+
+    <string name="theme_auto">Auto</string>
+    <string name="theme_light">Clair</string>
+    <string name="theme_dark">Sombre</string>
+
+    <!-- Après le 1er juin 2027. -->
+    <string name="done_title">Terminé</string>
+    <string name="done_body">Depuis le 1er juin 2027, plus rien n\'est bloqué.</string>
+    <string name="uninstall_button">Désinstaller</string>
+
+    <string name="channel_status">État du bloqueur</string>
+    <string name="notification_active">Bloqueur actif</string>
+    <string name="notification_off">Bloqueur désactivé</string>
+    <string name="notification_before">Verrou le 1er janvier à 00h00</string>
+    <plurals name="notification_days">
+        <item quantity="one">%1$d jour restant, jusqu\'au 1er juin 2027</item>
+        <item quantity="other">%1$d jours restants, jusqu\'au 1er juin 2027</item>
+    </plurals>
+    <string name="notification_incomplete">Protection incomplète</string>
+    <string name="notification_shortcut">Raccourci d\'accessibilité à retirer</string>
+    <string name="notification_need_service">Accessibilité à activer</string>
+    <string name="notification_need_admin">Administrateur de l\'appareil à activer</string>
+    <string name="notification_need_battery">Batterie sans restriction à activer</string>
+
+    <string name="guard_preview">Après le 1er janvier, cette page se fermera.</string>
+    <string name="guard_preview_part">Après le 1er janvier, une partie de cette page sera couverte.</string>
+    <string name="guard_closed">Page fermée : blocage actif jusqu\'au 1er juin 2027.</string>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Icône E2 : écran vertical blanc barré d'une croix (dessin sur 100 ramené à la zone visible de 72). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M49.68,30.96h8.64a8.64,8.64 0,0 1,8.64 8.64v28.8a8.64,8.64 0,0 1,-8.64 8.64h-8.64a8.64,8.64 0,0 1,-8.64 -8.64v-28.8a8.64,8.64 0,0 1,8.64 -8.64z" />
+    <path
+        android:pathData="M47.52,47.52L60.48,60.48M60.48,47.52L47.52,60.48"
+        android:strokeColor="@color/brand"
+        android:strokeLineCap="round"
+        android:strokeWidth="5.76" />
+</vector>

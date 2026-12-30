@@ -1,0 +1,3 @@
+android/prive/
+*.apk
+__pycache__/

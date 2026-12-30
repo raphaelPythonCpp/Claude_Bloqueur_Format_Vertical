@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Ces droits sur le mot de passe et l'écran de verrouillage sont abandonnés depuis Android 10 : sans effet pour une
+  appli récente, et jamais utilisés. Ils ne sont listés que pour allonger la page d'Android, afin que son bouton
+  « désactiver et désinstaller » ne tombe pas à l'endroit du « Désinstaller » précédent (double appui).
+-->
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <limit-password />
+        <expire-password />
+        <disable-keyguard-features />
+    </uses-policies>
+</device-admin>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Auto / Clair / Sombre. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginTop="12dp"
+    android:background="@drawable/group"
+    android:padding="5dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/track"
+        android:orientation="horizontal"
+        android:padding="3dp">
+
+        <TextView
+            android:id="@+id/theme_auto"
+            style="@style/Segment"
+            android:text="@string/theme_auto" />
+
+        <TextView
+            android:id="@+id/theme_light"
+            style="@style/Segment"
+            android:text="@string/theme_light" />
+
+        <TextView
+            android:id="@+id/theme_dark"
+            style="@style/Segment"
+            android:text="@string/theme_dark" />
+    </LinearLayout>
+</FrameLayout>
